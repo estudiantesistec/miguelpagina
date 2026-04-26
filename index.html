@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina oficial de Miguel </title>
+</head>
+<body>
+    <h1>Miguel De Jesús Juaréz De Leon</h1>
+<h2>futbolista</h2>
+<img src="mi foto.avif" width="300">
+<hr>
+<h2>quien es miguel</h2>
+<p>fhhj</p>
+<h2>Especialidades</h2>
+
+<ul>
+<li>gjhj</li>
+<li>dfjjg</li>
+<li>fffj</li>
+</ul>
+<h2>proyecto involucrados</h2>
+<div>msads</div>
+<div>hdskgd</div>
+<div>jfhjnhmjm</div>
+
+<h2>mision</h2>
+<p>skdv</p>
+
+<h2>vision</h2>
+<p>fdvdl</p>
+
+<div>toda mi información de contacto</div>
+
+<p>Escribime al whatsapp</p>
+<p>38826522</p>
+
+
+</body>
+</html><!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pagina oficial de Miguel</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: #0f172a;
+        color: white;
+        scroll-behavior: smooth;
+    }
+
+    /* NAVBAR */
+    nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: rgba(0,0,0,0.7);
+        backdrop-filter: blur(10px);
+        display: flex;
+        justify-content: space-around;
+        padding: 15px;
+        z-index: 1000;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #38bdf8;
+        transform: scale(1.1);
+    }
+
+    section {
+        padding: 100px 20px;
+    }
+
+    /* HERO */
+    .hero {
+        display: grid;
+        place-items: center;
+        text-align: center;
+    }
+
+    .hero img {
+        width: 200px;
+        border-radius: 50%;
+        box-shadow: 0 0 20px #38bdf8;
+    }
+
+    /* GRID */
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    /* TARJETAS GIRATORIAS */
+    .card {
+        perspective: 1000px;
+    }
+
+    .inner {
+        position: relative;
+        width: 100%;
+        height: 200px;
+        transition: transform 0.6s;
+        transform-style: preserve-3d;
+    }
+
+    .card:hover .inner {
+        transform: rotateY(180deg);
+    }
+
+    .front, .back {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        backface-visibility: hidden;
+        display: grid;
+        place-items: center;
+        border-radius: 15px;
+        padding: 10px;
+    }
+
+    .front {
+        background: #1e293b;
+    }
+
+    .back {
+        background: #38bdf8;
+        transform: rotateY(180deg);
+        color: black;
+    }
+
+    /* FORM */
+    form {
+        display: grid;
+        gap: 10px;
+        max-width: 400px;
+        margin: auto;
+    }
+
+    input, textarea {
+        padding: 10px;
+        border: none;
+        border-radius: 10px;
+    }
+
+    button {
+        background: #38bdf8;
+        border: none;
+        padding: 10px;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    /* WHATSAPP */
+    .whatsapp {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #25D366;
+        padding: 15px;
+        border-radius: 50%;
+        font-size: 24px;
+        text-decoration: none;
+        color: white;
+    }
+
+    /* ANIMACION SCROLL */
+    .hidden {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: all 0.6s;
+    }
+
+    .show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#inicio">🏠 Inicio</a>
+    <a href="#sobre">👤 Sobre mí</a>
+    <a href="#skills">⚽ Habilidades</a>
+    <a href="#proyectos">📂 Proyectos</a>
+    <a href="#contacto">📞 Contacto</a>
+</nav>
+
+<section id="inicio" class="hero">
+    <h1>⚽ Miguel De Jesús Juaréz</h1>
+    <h2>Futbolista Profesional</h2>
+    <img src="mi foto.avif">
+</section>
+
+<section id="sobre" class="hidden">
+    <h2>👤 ¿Quién es Miguel?</h2>
+    <p>Soy un futbolista apasionado por el deporte, enfocado en mejorar cada día, competir al máximo nivel y representar con orgullo mi talento dentro y fuera de la cancha.</p>
+</section>
+
+<section id="skills" class="hidden">
+    <h2>⚡ Especialidades</h2>
+    <div class="grid">
+        <div class="card">
+            <div class="inner">
+                <div class="front">⚽ Velocidad</div>
+                <div class="back">Gran rapidez en el campo</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="inner">
+                <div class="front">🎯 Precisión</div>
+                <div class="back">Excelente control del balón</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="inner">
+                <div class="front">💪 Resistencia</div>
+                <div class="back">Alto rendimiento físico</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="proyectos" class="hidden">
+    <h2>📂 Proyectos / Experiencia</h2>
+    <div class="grid">
+        <div class="card">
+            <div class="inner">
+                <div class="front">🏆 Torneos</div>
+                <div class="back">Participación en competencias locales</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="inner">
+                <div class="front">👥 Equipos</div>
+                <div class="back">Trabajo en equipo profesional</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="inner">
+                <div class="front">📈 Crecimiento</div>
+                <div class="back">Entrenamiento constante</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="hidden">
+    <h2>🎯 Misión</h2>
+    <p>Ser un jugador destacado, mejorar continuamente y aportar valor a cada equipo en el que participe.</p>
+
+    <h2>🚀 Visión</h2>
+    <p>Convertirme en un futbolista reconocido a nivel profesional e internacional.</p>
+</section>
+
+<section id="contacto" class="hidden">
+    <h2>📞 Contacto</h2>
+
+    <form>
+        <input type="text" placeholder="Tu nombre">
+        <input type="email" placeholder="Tu email">
+        <textarea placeholder="Tu mensaje"></textarea>
+        <button type="submit">Enviar ✉️</button>
+    </form>
+
+    <p>📱 Escríbeme directamente por WhatsApp</p>
+</section>
+
+<a class="whatsapp" href="https://wa.me/50238826522" target="_blank">💬</a>
+
+<script>
+    const elements = document.querySelectorAll('.hidden');
+
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting){
+                entry.target.classList.add('show');
+            }
+        });
+    });
+
+    elements.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
